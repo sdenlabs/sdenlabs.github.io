@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RF Manager privacy policy | SDEN Labs</title>
+<meta name="description" content="How RF Manager handles your data and which servers it contacts during tests.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="../index.html" aria-label="SDEN Labs home"><svg class="mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><defs><linearGradient id="sdlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b5bf0"/><stop offset="1" stop-color="#0fb5a8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#sdlg)"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"><path d="M18 33a13 13 0 0 1 13 13"/><path d="M18 22a24 24 0 0 1 24 24"/><path d="M18 11a35 35 0 0 1 35 35" opacity=".55"/></g><circle cx="19" cy="45" r="5" fill="#fff"/></svg><span class="word">sden<b>labs</b></span></a>
+    <nav class="nav">
+      <a href="../index.html#apps">Apps</a>
+      <a href="../support.html">Support</a>
+      <a href="../privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap narrow prose rfm">
+<p class="meta"><a href="index.html">RF Manager</a> · Privacy policy</p>
+<h1>RF Manager privacy policy</h1>
+<p class="meta">Effective 6 December 2026 · Developer: SDEN Labs · Package: com.aistudio.rfsurvey.tool</p>
+
+<div class="summary"><h3>In short</h3>
+<ul><li>We do not collect, store or receive any data from RF Manager.</li>
+<li>No account, no ads, no analytics, no crash reporting.</li>
+<li>Test results stay on your device. The app only connects to the servers needed for the test you start.</li></ul></div>
+
+<h2>What the app uses and why</h2>
+<div class="tablewrap"><table>
+<tr><th>Permission / data</th><th>Why</th><th>Where it goes</th></tr>
+<tr><td>Location (precise / approximate) and Nearby Wi-Fi devices</td><td>Android requires these to let an app read Wi-Fi scan results and the connected network's details. RF Manager does <strong>not</strong> record your GPS position.</td><td>Scan results are stored on your device only.</td></tr>
+<tr><td>Wi-Fi and network state</td><td>To scan, detect roaming and show connection details (IP, gateway, DNS).</td><td>Stored on your device only.</td></tr>
+<tr><td>Internet</td><td>To run the network tests you start: ping, iPerf3, speed test, subnet scan and optional SSH to your own controller.</td><td>See "Servers the app contacts" below.</td></tr>
+<tr><td>Session titles, locations and notes you type</td><td>To label your surveys and reports.</td><td>Stored on your device only.</td></tr>
+<tr><td>Server addresses and credentials you enter (iPerf3, SSH)</td><td>To connect to your own equipment.</td><td>Stored on your device and sent only to the host you entered.</td></tr>
+</table></div>
+
+<h2>Servers the app contacts</h2>
+<p>Like any network test, these connections reveal your device's public IP address to the server you are testing against. No other data from the app is sent to them.</p>
+<ul>
+<li><strong>Speed test</strong>: Cloudflare (speed.cloudflare.com), with Hetzner and OVH public test files as fall-backs.</li>
+<li><strong>Ping and watch</strong>: the targets you choose; by default your gateway, your DNS servers and public resolvers (1.1.1.1, 8.8.8.8, 9.9.9.9).</li>
+<li><strong>iPerf3 and SSH</strong>: only the hosts you enter.</li>
+<li><strong>Subnet scanner</strong>: devices on the local network you are connected to.</li>
+</ul>
+
+<h2>Data we collect</h2>
+<p>None. RF Manager has no server of ours and sends nothing to us. We cannot see your results.</p>
+
+<h2>Sharing</h2>
+<p>Reports and exports leave your device only when you choose to save or share them. Whoever receives them handles them under their own terms.</p>
+
+<h2>Security, retention and deletion</h2>
+<p>Results are kept in the app's private storage until you delete them in the app. Uninstalling RF Manager, or clearing its storage in Android Settings, deletes all of its data permanently.</p>
+
+<h2>Account deletion</h2>
+<p>RF Manager does not have user accounts, so there is no account to delete.</p>
+<h2>Children</h2>
+<p>The app is a professional tool and is not directed at children under 13. We do not knowingly collect information from children — the app does not collect personal information from anyone.</p>
+
+<h2>Your rights</h2>
+<p>Under UK and EU data protection law (UK GDPR / GDPR) you have rights to access, correct and delete your personal data. Because we do not receive or store data from the app, there is nothing for us to hand over or delete: all app data is on your device and under your control. You can still contact us with any privacy question and we will reply.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app changes in a way that affects your privacy, we will update this page and the date at the top before the new version is released.</p>
+
+<h2>Contact</h2>
+<p>SDEN Labs — <a href="mailto:privacy@sdenlabs.com">privacy@sdenlabs.com</a></p>
+</article>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo small" href="../index.html"><svg class="mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><defs><linearGradient id="sdlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b5bf0"/><stop offset="1" stop-color="#0fb5a8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#sdlg)"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"><path d="M18 33a13 13 0 0 1 13 13"/><path d="M18 22a24 24 0 0 1 24 24"/><path d="M18 11a35 35 0 0 1 35 35" opacity=".55"/></g><circle cx="19" cy="45" r="5" fill="#fff"/></svg><span class="word">sden<b>labs</b></span></a>
+      <p class="muted">Small, private tools for Wi-Fi engineers and anyone who wants their secrets kept offline.</p>
+    </div>
+    <div class="cols">
+      <div><h4>Apps</h4>
+        <a href="../ap-snap/index.html">AP Snap</a>
+        <a href="../rf-manager/index.html">RF Manager</a>
+        <a href="../rf-collector/index.html">RF Collector</a>
+        <a href="../secrypt/index.html">Secrypt</a></div>
+      <div><h4>Privacy</h4>
+        <a href="../ap-snap/privacy.html">AP Snap</a>
+        <a href="../rf-manager/privacy.html">RF Manager</a>
+        <a href="../rf-collector/privacy.html">RF Collector</a>
+        <a href="../secrypt/privacy.html">Secrypt</a></div>
+      <div><h4>Company</h4>
+        <a href="../support.html">Support</a>
+        <a href="../terms.html">Terms of use</a>
+        <a href="../privacy.html">Website privacy</a>
+        <a href="mailto:support@sdenlabs.com">support@sdenlabs.com</a></div>
+    </div>
+  </div>
+  <div class="wrap fine">© 2026 SDEN Labs. Google Play and the Google Play logo are trademarks of Google LLC. App Store is a service mark of Apple Inc.</div>
+</footer>
+</body>
+</html>

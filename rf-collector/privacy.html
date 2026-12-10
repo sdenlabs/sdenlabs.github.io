@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RF Collector privacy policy | SDEN Labs</title>
+<meta name="description" content="How RF Collector records Wi-Fi test data and seals it for your engineer.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="../index.html" aria-label="SDEN Labs home"><svg class="mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><defs><linearGradient id="sdlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b5bf0"/><stop offset="1" stop-color="#0fb5a8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#sdlg)"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"><path d="M18 33a13 13 0 0 1 13 13"/><path d="M18 22a24 24 0 0 1 24 24"/><path d="M18 11a35 35 0 0 1 35 35" opacity=".55"/></g><circle cx="19" cy="45" r="5" fill="#fff"/></svg><span class="word">sden<b>labs</b></span></a>
+    <nav class="nav">
+      <a href="../index.html#apps">Apps</a>
+      <a href="../support.html">Support</a>
+      <a href="../privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap narrow prose rfc">
+<p class="meta"><a href="index.html">RF Collector</a> · Privacy policy</p>
+<h1>RF Collector privacy policy</h1>
+<p class="meta">Effective 6 December 2026 · Developer: SDEN Labs · Applies to RF Collector for Android (in development), Windows and macOS</p>
+
+<div class="summary"><h3>In short</h3>
+<ul><li>RF Collector records how your device's Wi-Fi performs during a test that you start.</li>
+<li>Results are encrypted on your device so only the engineer who gave you the test can read them. We (SDEN Labs) cannot read them and never receive them.</li>
+<li>Nothing is uploaded automatically. You decide when to export the sealed file and who to send it to.</li></ul></div>
+
+<h2>What a test records</h2>
+<ul>
+<li><strong>Wi-Fi measurements</strong>: nearby access points (network name, BSSID, channel, signal), the access point you are connected to, roaming events, ping times and throughput results.</li>
+<li><strong>Test details you enter</strong>: building, floor, notes, and an optional floor plan with the points you tap while walking.</li>
+<li><strong>Device and network settings</strong>: device model, operating-system version, Wi-Fi adapter and driver settings, power-saving and battery state, IP, gateway, DNS, proxy and VPN presence. These help the engineer find device-side causes. Wi-Fi passwords are never collected.</li>
+</ul>
+<p>RF Collector does not record your GPS position, contacts, messages, photos or browsing.</p>
+
+<h2>Permissions (Android)</h2>
+<p>Android requires the Location and Nearby Wi-Fi devices permissions for an app to read Wi-Fi scan results; they are used only for that. Internet access is used for the ping, throughput and speed tests listed below.</p>
+
+<h2>Servers the app contacts during a test</h2>
+<ul>
+<li>Ping targets: your gateway, your DNS servers and public resolvers (1.1.1.1, 8.8.8.8, 9.9.9.9).</li>
+<li>Throughput: the iPerf3 server set by your engineer, and optionally public speed-test servers (Cloudflare, Hetzner).</li>
+</ul>
+<p>These servers see your public IP address, as with any network test. No test data is sent to them.</p>
+
+<h2>Who can read the results</h2>
+<p>Each test is sealed with your engineer's public key (P-256 + AES-GCM) when it is saved. Only the holder of the matching private key — your engineer — can open it. The data controller for the results is the organisation that asked you to run the test; please contact them about how they use the data.</p>
+
+<h2>Retention and deletion</h2>
+<p>Sealed tests stay on your device until you delete them or uninstall the app. After exporting, the copy you sent is held by its recipient.</p>
+
+<h2>Account deletion</h2>
+<p>RF Collector does not have user accounts, so there is no account to delete.</p>
+<h2>Children</h2>
+<p>The app is a professional tool and is not directed at children under 13. We do not knowingly collect information from children — the app does not collect personal information from anyone.</p>
+
+<h2>Your rights</h2>
+<p>Under UK and EU data protection law (UK GDPR / GDPR) you have rights to access, correct and delete your personal data. Because we do not receive or store data from the app, there is nothing for us to hand over or delete: all app data is on your device and under your control. You can still contact us with any privacy question and we will reply.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app changes in a way that affects your privacy, we will update this page and the date at the top before the new version is released.</p>
+
+<h2>Contact</h2>
+<p>SDEN Labs — <a href="mailto:privacy@sdenlabs.com">privacy@sdenlabs.com</a></p>
+</article>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo small" href="../index.html"><svg class="mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><defs><linearGradient id="sdlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b5bf0"/><stop offset="1" stop-color="#0fb5a8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#sdlg)"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"><path d="M18 33a13 13 0 0 1 13 13"/><path d="M18 22a24 24 0 0 1 24 24"/><path d="M18 11a35 35 0 0 1 35 35" opacity=".55"/></g><circle cx="19" cy="45" r="5" fill="#fff"/></svg><span class="word">sden<b>labs</b></span></a>
+      <p class="muted">Small, private tools for Wi-Fi engineers and anyone who wants their secrets kept offline.</p>
+    </div>
+    <div class="cols">
+      <div><h4>Apps</h4>
+        <a href="../ap-snap/index.html">AP Snap</a>
+        <a href="../rf-manager/index.html">RF Manager</a>
+        <a href="../rf-collector/index.html">RF Collector</a>
+        <a href="../secrypt/index.html">Secrypt</a></div>
+      <div><h4>Privacy</h4>
+        <a href="../ap-snap/privacy.html">AP Snap</a>
+        <a href="../rf-manager/privacy.html">RF Manager</a>
+        <a href="../rf-collector/privacy.html">RF Collector</a>
+        <a href="../secrypt/privacy.html">Secrypt</a></div>
+      <div><h4>Company</h4>
+        <a href="../support.html">Support</a>
+        <a href="../terms.html">Terms of use</a>
+        <a href="../privacy.html">Website privacy</a>
+        <a href="mailto:support@sdenlabs.com">support@sdenlabs.com</a></div>
+    </div>
+  </div>
+  <div class="wrap fine">© 2026 SDEN Labs. Google Play and the Google Play logo are trademarks of Google LLC. App Store is a service mark of Apple Inc.</div>
+</footer>
+</body>
+</html>
