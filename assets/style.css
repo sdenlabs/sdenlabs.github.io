@@ -1,20 +1,20 @@
 :root {
   --bg: #f7f8fc; --surface: #ffffff; --surface-2: #eef0f8; --text: #14162b; --muted: #5a5f7a;
   --line: #dde0ee; --brand: #5b5bf0; --brand-2: #0fb5a8; --link: #4646d8;
-  --ap: #0d9488; --sec: #6d4aff; --rfm: #ea6a12; --rfc: #16a34a; --wr: #E07A5F; --hi: #E8A33D;
+  --ap: #0d9488; --sec: #6d4aff; --rfm: #ea6a12; --rfc: #16a34a; --wr: #E07A5F; --hi: #D9822B;
   --radius: 18px; --shadow: 0 1px 2px rgba(20,22,43,.05), 0 8px 30px rgba(20,22,43,.06);
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0d0f1c; --surface: #151829; --surface-2: #1c2036; --text: #e8eaf6; --muted: #9aa0bf;
-    --line: #2a2f4a; --link: #9d9dff; --ap: #2dd4bf; --sec: #a58bff; --rfm: #fb923c; --rfc: #4ade80; --wr: #E07A5F; --hi: #E8A33D;
+    --line: #2a2f4a; --link: #9d9dff; --ap: #2dd4bf; --sec: #a58bff; --rfm: #fb923c; --rfc: #4ade80; --wr: #E07A5F; --hi: #D9822B;
     --shadow: none; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #0d0f1c; --surface: #151829; --surface-2: #1c2036; --text: #e8eaf6; --muted: #9aa0bf;
-  --line: #2a2f4a; --link: #9d9dff; --ap: #2dd4bf; --sec: #a58bff; --rfm: #fb923c; --rfc: #4ade80; --wr: #E07A5F; --hi: #E8A33D;
+  --line: #2a2f4a; --link: #9d9dff; --ap: #2dd4bf; --sec: #a58bff; --rfm: #fb923c; --rfc: #4ade80; --wr: #E07A5F; --hi: #D9822B;
   --shadow: none; color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -68,6 +68,7 @@ h3 { font-size: 1.15rem; margin: 1.6rem 0 .4rem; }
 .icon { width: 56px; height: 56px; border-radius: 15px; background: var(--accent); display: grid; place-items: center; flex: none; }
 .icon svg { width: 34px; height: 34px; }
 .ap { --accent: var(--ap); } .sec { --accent: var(--sec); } .rfm { --accent: var(--rfm); } .rfc { --accent: var(--rfc); } .wr { --accent: var(--wr); } .hi { --accent: var(--hi); }
+.hi .icon { background: #F2DFC1; } .hi .icon svg { width: 100%; height: 100%; }
 
 .status { display: inline-flex; gap: 6px; flex-wrap: wrap; }
 .tag { font-size: .75rem; font-weight: 600; padding: 3px 9px; border-radius: 99px; background: var(--surface-2); color: var(--muted); }
