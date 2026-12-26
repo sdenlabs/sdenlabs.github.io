@@ -47,7 +47,7 @@ h3 { font-size: 1.15rem; margin: 1.6rem 0 .4rem; }
 .nav a:hover, .nav a[aria-current] { color: var(--text); background: var(--surface-2); }
 
 /* hero */
-.hero { padding: 72px 0 40px; text-align: center; }
+.hero { padding: 72px 16px 40px; text-align: center; }
 .hero .big-mark { width: 88px; height: 88px; margin-bottom: 18px; }
 .hero p.lead { font-size: 1.2rem; color: var(--muted); max-width: 640px; margin: 0 auto; }
 .grad { background: linear-gradient(90deg, var(--brand), var(--brand-2)); -webkit-background-clip: text;
